@@ -40,6 +40,19 @@ A two-page interactive Tableau dashboard for QuickBasket, a grocery delivery bus
 - Table calculations for store rank, share of orders and month-on-month growth
 - Parameters, dashboard filter and highlight actions, and navigation buttons
 
+## Dataset
+
+Download [`QuickBasket_Dataset.xlsx`](https://github.com/SwastikaGhosal2040/QuickBasket-Tableau-Dashboard/raw/main/QuickBasket_Dataset.xlsx).
+
+| Sheet | Rows | One row is |
+|---|---|---|
+| Orders | 13,634 | One product line in an order (5,878 orders) |
+| Stores | 12 | One store |
+| Targets | 208 | One store's sales target for one month |
+| Data_Dictionary | 28 | A column description |
+
+**Data quality:** the data was checked and needed no cleaning. There are no duplicate rows, unknown store IDs, inconsistent spellings or invalid dates. The only blanks are expected ones: delivery time is empty for cancelled orders, and customer rating is empty where no rating was recorded.
+
 ## How to open it
 
 1. Download [`QuickBasket_Dashboard.twbx`](https://github.com/SwastikaGhosal2040/QuickBasket-Tableau-Dashboard/raw/main/QuickBasket_Dashboard.twbx).
