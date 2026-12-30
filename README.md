@@ -57,3 +57,7 @@ Download [`QuickBasket_Dataset.xlsx`](https://github.com/SwastikaGhosal2040/Quic
 
 1. Download [`QuickBasket_Dashboard.twbx`](https://github.com/SwastikaGhosal2040/QuickBasket-Tableau-Dashboard/raw/main/QuickBasket_Dashboard.twbx).
 2. Open it in Tableau Desktop 2026.2 or later. The data is packed inside the file.
+
+## Author
+
+[Swastika Ghosal](https://www.linkedin.com/in/swastika-ghosal-731051298/)
